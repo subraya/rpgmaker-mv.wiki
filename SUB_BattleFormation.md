@@ -10,27 +10,27 @@ This plugin has three main goals:
 
 ### Configurable parameters
 
-- **Option Menu Name (default: 'Battle Formation')
+- **Option Menu Name (default: 'Battle Formation')**
 
 Text label for the main menu option.
  
-- _Line Formation Name (default: 'Line')_
+- **Line Formation Name (default: 'Line')**
 
 Text label for line formation.
 
-- _X Formation Name (default: 'X-Formation')_
+- **X Formation Name (default: 'X-Formation')**
 
 Text label for X formation.
 
-- _V Formation Name (default: 'V-Formation')_
+- **V Formation Name (default: 'V-Formation')**
 
 Text label for V formation.
 
-- _Hide When Disabled (default: 'true')_
+- **Hide When Disabled (default: 'true')**
 
 If true, the battle formation command on the main menu window will only be visible (and accessible) when the party has 5 members. If false, the command will be visible but disabled.
 
--_ Allow Param Changes (default: 'true')_
+- **Allow Param Changes (default: 'true')**
 
 If true, party members' on battle stats will change accordgin to the battle formation:
 
