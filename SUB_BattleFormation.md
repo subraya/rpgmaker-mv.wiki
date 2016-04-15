@@ -12,6 +12,8 @@ This plugin has three main goals:
 
 ![](http://s30.postimg.org/j5ykumv3l/menu.png)
 
+![](http://postimg.org/image/y7x2660nf/)
+
 ### Configurable parameters
 
 - **Option Menu Name (default: 'Battle Formation')**
