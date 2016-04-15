@@ -10,7 +10,7 @@ This plugin has three main goals:
 
 ### Configurable parameters
 
-- _Option Menu Name (default: 'Battle Formation')_
+- **Option Menu Name (default: 'Battle Formation')
 
 Text label for the main menu option.
  
