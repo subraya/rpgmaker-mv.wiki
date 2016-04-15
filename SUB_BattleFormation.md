@@ -10,7 +10,7 @@ This plugin has three main goals:
 
 ### Screen caps
 
-![](http://postimg.org/image/f9l8yna3x/)
+![](http://s30.postimg.org/j5ykumv3l/menu.png)
 
 ### Configurable parameters
 
