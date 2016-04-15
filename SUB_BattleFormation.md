@@ -12,7 +12,7 @@ This plugin has three main goals:
 
 ![](http://s30.postimg.org/j5ykumv3l/menu.png)
 
-![](http://postimg.org/image/y7x2660nf/)
+![](http://s9.postimg.org/55is3cedr/screen.png)
 
 ### Configurable parameters
 
