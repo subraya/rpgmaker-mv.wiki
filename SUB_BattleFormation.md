@@ -2,11 +2,11 @@
 
 This plugin has three main goals:
 
-1 allows you to fight with 5 members instead of 4
+1. allows you to fight with 5 members instead of 4
 
-2 allows you to change the party's battle formation. In this pluguin, battle formations means how the party's sprites are arrange in the battle screen.
+2. allows you to change the party's battle formation. In this pluguin, battle formations means how the party's sprites are arrange in the battle screen.
 
-3 battle formations will also affect in-battle stats. Actors in the front line will have increased atk, mat ang agi, but will also have lower defenses. Actors in the back line will suffer the opposite effects
+3. battle formations will also affect in-battle stats. Actors in the front line will have increased atk, mat ang agi, but will also have lower defenses. Actors in the back line will suffer the opposite effects
 
 ### Configurable parameters
 
