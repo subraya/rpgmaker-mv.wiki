@@ -1,5 +1,5 @@
 
- ### Introduction
+ ######  Introduction
 
 This plugin has three main goals:
 
@@ -9,7 +9,7 @@ This plugin has three main goals:
 
 3 battle formations will also affect in-battle stats. Actors in the front line will have increased atk, mat ang agi, but will also have lower defenses. Actors in the back line will suffer the opposite effects
 
- ### Configurable parameters
+ ### ### Configurable parameters
 
 - Option Menu Name (default: 'Battle Formation')
 
